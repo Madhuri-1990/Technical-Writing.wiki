@@ -1,1 +1,1 @@
-DITA: DITA stands for Darwin Information Typing Architecture. It is a standard framework followed in technical Writing. I have so far learnt the following postulates of DITA.
+Welcome to Madhuri's world of Technical Writing. In this document, I have documented (and will continue to document) my learnings on Technical Writing. I have used the default Markdown syntax provided by GitHub.
